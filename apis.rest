@@ -6,6 +6,6 @@ Content-Type: application/json
 
 {
     "name": "RAt",
-    "email": "randoa@gmail.com",
+    "email": "randwa@gmail.com",
     "password": "Password123!"
 }
